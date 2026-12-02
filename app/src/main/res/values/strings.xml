@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">텍스트 QR 생성기</string>
+    <string name="menu_make_qr">QR 만들기</string>
+    <string name="guide_tip">삼성 카메라에서 [T] 아이콘으로 글자를 선택한 뒤\n\'공유\' 또는 \'QR 만들기\'를 누르면 바로 생성됩니다.</string>
+    <string name="hint_input">원본 텍스트 (직접 편집 가능)</string>
+    <string name="switch_strip_whitespace">줄바꿈 및 공백 제거 후 QR 생성</string>
+    <string name="btn_paste">클립보드 붙여넣기</string>
+    <string name="btn_save">갤러리에 저장</string>
+    <string name="btn_share_qr">QR 이미지 공유</string>
+</resources>
