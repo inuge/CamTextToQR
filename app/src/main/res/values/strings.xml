@@ -6,6 +6,9 @@
     <string name="hint_input">원본 텍스트 (직접 편집 가능)</string>
     <string name="switch_strip_whitespace">줄바꿈 및 공백 제거 후 QR 생성</string>
     <string name="btn_paste">클립보드 붙여넣기</string>
+    <string name="btn_add_list">목록에 저장</string>
     <string name="btn_save">갤러리에 저장</string>
     <string name="btn_share_qr">QR 이미지 공유</string>
+    <string name="section_saved_list">저장된 목록</string>
+    <string name="hint_search">이름 또는 코드로 검색</string>
 </resources>
